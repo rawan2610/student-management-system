@@ -1,0 +1,22 @@
+/* Modal styling to match the list card */
+.modal-content {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.modal-header {
+  padding: 1rem 1.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+.modal-footer {
+  padding: 1rem 1.5rem;
+}
+
+/* Optional: Add shadow to match the card */
+.modal-content.bg-warning {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}

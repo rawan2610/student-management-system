@@ -1,0 +1,49 @@
+<div class="modal-content bg-warning">
+  <div class="modal-header border-0 py-3">
+    <h6 class="modal-title fw-bold mb-0">{{ studentObj.studentId === 0 ? 'Add Student' : 'Edit Student' }}</h6>
+    <button type="button" class="btn-close btn-close-sm" (click)="onCancel()"></button>
+  </div>
+
+  <div class="modal-body p-3" style="max-height: 60vh; overflow-y: auto;">
+    <form id="studentForm">
+      <div class="row g-3">
+        <div class="col-12">
+          <input type="text" [(ngModel)]="studentObj.studName" name="studName" class="form-control form-control-sm" placeholder="Full Name" />
+        </div>
+        
+        <div class="col-6">
+          <input type="text" [(ngModel)]="studentObj.mobileNo" name="mobileNo" class="form-control form-control-sm" placeholder="Mobile" />
+        </div>
+        
+        <div class="col-6">
+          <input type="email" [(ngModel)]="studentObj.email" name="email" class="form-control form-control-sm" placeholder="Email" />
+        </div>
+        
+        <div class="col-6">
+          <input type="text" [(ngModel)]="studentObj.city" name="city" class="form-control form-control-sm" placeholder="City" />
+        </div>
+        
+        <div class="col-6">
+          <input type="text" [(ngModel)]="studentObj.state" name="state" class="form-control form-control-sm" placeholder="State" />
+        </div>
+        
+        <div class="col-12">
+          <input type="text" [(ngModel)]="studentObj.pincode" name="pincode" class="form-control form-control-sm" placeholder="Pincode" />
+        </div>
+        
+        <div class="col-12">
+          <input type="text" [(ngModel)]="studentObj.addressLine1" name="addressLine1" class="form-control form-control-sm" placeholder="Address Line 1" />
+        </div>
+        
+        <div class="col-12">
+          <input type="text" [(ngModel)]="studentObj.addressLine2" name="addressLine2" class="form-control form-control-sm" placeholder="Address Line 2" />
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <div class="modal-footer border-0 py-2">
+    <button type="button" class="btn btn-sm btn-secondary" (click)="onCancel()">Cancel</button>
+    <button type="button" class="btn btn-sm btn-success" (click)="onSaveStudent()">Save</button>
+  </div>
+</div>
